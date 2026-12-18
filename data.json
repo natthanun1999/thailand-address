@@ -2031,6 +2031,12 @@
         "districtId": "1104",
         "provinceId": "2",
         "subDistrictName": "สำโรงกลาง"
+      },
+      {
+        "subDistrictId": "104502",
+        "districtId": "1045",
+        "provinceId": "1",
+        "subDistrictName": "คลองเจ้าคุณสิงห์"
       }
     ],
     "districtList": [
@@ -2038,12 +2044,21 @@
         "districtId": "1104",
         "proviceId": "2",
         "districtName": "พระประแดง"
+      },
+      {
+        "districtId": "1045",
+        "proviceId": "1",
+        "districtName": "เขตวังทองหลาง"
       }
     ],
     "provinceList": [
       {
         "provinceId": "2",
         "provinceName": "สมุทรปราการ"
+      },
+      {
+        "provinceId": "1",
+        "provinceName": "กรุงเทพมหานคร"
       }
     ]
   },
